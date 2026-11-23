@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying OmniRAN paper when using this software."
+title: "Full Phase Space Unfolding with Reweighting Adversarial Networks"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Qureshi
+    given-names: Umar Sohail
+  - family-names: Nachman
+    given-names: Benjamin

@@ -1,0 +1,45 @@
+{
+  "experiment": "h1",
+  "processed_dir": "data/h1/processed",
+  "output_root": "runs",
+  "seeds": [
+    17,
+    23,
+    41,
+    59
+  ],
+  "device": "auto",
+  "num_workers": 4,
+  "num_threads": 4,
+  "methods": {
+    "omniran": {
+      "epochs": 100,
+      "batch_size": 128,
+      "gen_lr": 0.0001,
+      "critic_lr": 0.0001,
+      "generator_every": 5,
+      "ema_half_lives": [
+        100,
+        500,
+        2000
+      ],
+      "val_max_events": 32768,
+      "projections": 256,
+      "val_every_events": 250000,
+      "checkpoint_every_events": 250000,
+      "patience_epochs": 10.0,
+      "shortlist_size": 4,
+      "snapshot_window": 5,
+      "eval_batch_size": 256,
+      "log_every": 500
+    },
+    "omnifold": {
+      "iterations": 5,
+      "epochs": 100,
+      "patience": 10,
+      "batch_size": 500,
+      "lr": 0.001,
+      "eval_batch_size": 256
+    }
+  }
+}

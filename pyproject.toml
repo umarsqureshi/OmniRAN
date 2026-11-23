@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omniran"
+version = "0.1.0"
+description = "Full phase-space unfolding with reweighting adversarial networks"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24", "scipy>=1.10", "torch>=2.1", "matplotlib>=3.8",
+    "h5py>=3.8", "pandas>=2.0", "tables>=3.8", "schedulefree==1.4.1",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools]
+license-files = ["THIRD_PARTY_NOTICES.txt"]
+
+[tool.setuptools.packages.find]
+include = ["omniran*"]
+
+[tool.setuptools.package-data]
+omniran = ["report_assets/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
